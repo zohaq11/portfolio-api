@@ -9,6 +9,9 @@
     "pdf-parse": "^1.1.1"
   },
   "scripts": {
-    "build": "node scripts/generateEmbeddings.js"
+    "dev": "npx vercel dev",
+    "build": "node scripts/generateEmbeddings.js",
+    "release:minor": "npm version minor && git push origin main --follow-tags",
+    "release:major": "npm version major && git push origin main --follow-tags"
   }
 }
