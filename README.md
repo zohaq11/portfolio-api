@@ -39,6 +39,13 @@ User Message
 - Cosine similarity search
 - In-memory caching
 
+## 🔄 Version Control & Deployment
+
+- **Semantic Versioning:** Tracks releases using npm package versions and Git tags.
+- **Automated Versioning:** Automatically increments patch versions on deployment, with support for minor and major releases.
+- **Continuous Deployment:** Vercel automatically deploys backend changes pushed to the main branch.
+- **Release History:** Uses Git tags to track versioned releases and development milestones.
+
 ## 📁 Project Structure
 
 ```txt
